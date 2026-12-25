@@ -5,19 +5,8 @@ import { redirect } from "next/navigation";
 import { getAdminSession } from "@/lib/admin-auth";
 import { commitFiles, getFile } from "@/lib/github";
 import { serializePost } from "@/lib/frontmatter";
+import { RESERVED_SLUGS, validatePost } from "@/lib/post-rules";
 import { slugify } from "@/lib/slug";
-
-const RESERVED = new Set([
-  "admin",
-  "login",
-  "api",
-  "blog",
-  "images",
-  "_next",
-  "favicon.ico",
-  "robots.txt",
-  "sitemap.xml",
-]);
 
 export async function savePost(prevState, formData) {
   if (!(await getAdminSession())) {
@@ -36,23 +25,8 @@ export async function savePost(prevState, formData) {
   const originalSlug = String(formData.get("originalSlug") || "").trim();
   const slug = slugify(formData.get("slug") || title);
 
-  if (!title) return { error: "Title is required." };
-  if (!content.trim()) return { error: "Content is required." };
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) {
-    return { error: "Date must be YYYY-MM-DD." };
-  }
-  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
-    return { error: "Invalid slug." };
-  }
-  if (RESERVED.has(slug)) {
-    return { error: "That slug is reserved by an app route." };
-  }
-  if (content.length > 500_000) {
-    return { error: "Post is too large." };
-  }
-  if (tags.length > 10) {
-    return { error: "Use at most 10 tags." };
-  }
+  const error = validatePost({ title, content, date, slug, tags });
+  if (error) return { error };
 
   try {
     const existing = await getFile(`posts/${slug}.md`);
@@ -100,7 +74,7 @@ export async function deletePost(formData) {
   }
 
   const slug = slugify(formData.get("slug"));
-  if (!slug || RESERVED.has(slug)) {
+  if (!slug || RESERVED_SLUGS.has(slug)) {
     return { error: "Invalid slug." };
   }
 
