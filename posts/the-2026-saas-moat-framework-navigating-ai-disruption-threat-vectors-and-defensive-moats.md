@@ -36,6 +36,7 @@ Private Equity (PE) firms account for approximately 70% of acquisitions for SaaS
 
 AI disruption operates through two fundamental economic mechanisms: Supply Shocks (flooding the market with alternative solutions and depressing pricing) and Demand Shocks (eroding or eliminating the end-customer base).
 
+```text
                             AI DISRUPTION VECTORS
                                       │
           ┌───────────────────────────┴───────────────────────────┐
@@ -48,42 +49,43 @@ AI disruption operates through two fundamental economic mechanisms: Supply Shock
   ├─ 4. Platform Feature Absorption                      └─ 10. Agentic Replacement
   ├─ 5. Custom Software at SaaS Prices
   └─ 6. Model Product Absorption
+```
 
 
 2.1 Supply-Side Shocks (6 Vectors)
 
-#	Threat Vector	Mechanism & Operational Impact	Industry Example / Manifestation
-1	Customer Vibe Coding	End customers build lightweight in-house tools using natural language AI interfaces. Customers rarely use all 50 features of a complex SaaS; they only need the 3 core features relevant to their daily workflow.	A non-technical business owner prompts an LLM to build a bespoke internal tool rather than paying for a multi-feature SaaS platform.
-2	Competitor Feature Parity	Rival software platforms leverage AI coding assistants to duplicate existing feature sets rapidly, collapsing development timelines and feature differentiation.	Market analysis revealed 46 AI notetakers (e.g. Otter [2016], Fireflies, Crisp, Fathom, TLDDV, ReadAi, Circle Back, Granola) reaching near-identical feature set parity rapidly.
-3	Open-Source Acceleration	AI speeds up open-source software development. Concurrently, non-technical buyers who previously avoided open source can now deploy and manage it via conversational LLM interfaces (e.g. Claude Code).	Non-technical operators running open-source code instances locally or on cloud servers using LLM execution instructions.
-4	Platform Feature Absorption	Core platforms or Systems of Record (e.g. CRMs like Salesforce, HubSpot, Close) use UI specs provided by third-party add-ons to build matching capabilities directly into the core platform in days or weeks.	CRM platforms building native scheduling, reporting, or communication add-on features for free, instantly displacing single-feature integration partners.
-5	Custom Software at SaaS Prices	Agencies transition from charging high upfront project fees (30k–50k) to charging recurring monthly SaaS fees (299–999/month) for fully bespoke, vibe-coded software backed by ongoing support.	An agency replacing standardized $99/month off-the-shelf SaaS by delivering a fully customized app tailored to a client's exact processes at a competitive monthly rate.
-6	Model Absorption	Underlying foundational AI models absorb the core utility of standalone applications directly into their native interfaces or API ecosystem.	First-generation AI apps focused strictly on basic copywriting, headline generation, or stock image creation being completely rendered obsolete by baseline LLM updates.
+| # | Threat Vector | Mechanism & Operational Impact | Industry Example / Manifestation |
+|---|---|---|---|
+| 1 | Customer Vibe Coding | End customers build lightweight in-house tools using natural language AI interfaces. Customers rarely use all 50 features of a complex SaaS; they only need the 3 core features relevant to their daily workflow. | A non-technical business owner prompts an LLM to build a bespoke internal tool rather than paying for a multi-feature SaaS platform. |
+| 2 | Competitor Feature Parity | Rival software platforms leverage AI coding assistants to duplicate existing feature sets rapidly, collapsing development timelines and feature differentiation. | Market analysis revealed 46 AI notetakers (e.g. Otter [2016], Fireflies, Crisp, Fathom, TLDDV, ReadAi, Circle Back, Granola) reaching near-identical feature set parity rapidly. |
+| 3 | Open-Source Acceleration | AI speeds up open-source software development. Concurrently, non-technical buyers who previously avoided open source can now deploy and manage it via conversational LLM interfaces (e.g. Claude Code). | Non-technical operators running open-source code instances locally or on cloud servers using LLM execution instructions. |
+| 4 | Platform Feature Absorption | Core platforms or Systems of Record (e.g. CRMs like Salesforce, HubSpot, Close) use UI specs provided by third-party add-ons to build matching capabilities directly into the core platform in days or weeks. | CRM platforms building native scheduling, reporting, or communication add-on features for free, instantly displacing single-feature integration partners. |
+| 5 | Custom Software at SaaS Prices | Agencies transition from charging high upfront project fees (30k–50k) to charging recurring monthly SaaS fees (299–999/month) for fully bespoke, vibe-coded software backed by ongoing support. | An agency replacing standardized $99/month off-the-shelf SaaS by delivering a fully customized app tailored to a client's exact processes at a competitive monthly rate. |
+| 6 | Model Absorption | Underlying foundational AI models absorb the core utility of standalone applications directly into their native interfaces or API ecosystem. | First-generation AI apps focused strictly on basic copywriting, headline generation, or stock image creation being completely rendered obsolete by baseline LLM updates. |
 
 2.2 Demand-Side Shocks (4 Vectors)
 
-#	Threat Vector	Mechanism & Operational Impact	Industry Example / Manifestation
-7	Customer Industry Elimination	AI wipes out entire customer business categories, causing severe involuntary churn that product improvements cannot reverse.	80% to 90% of traditional translation and transcription agencies face revenue collapse due to automated AI processing, severely impacting the SaaS vendors selling to them.
-8	Seat Contraction	Automated AI workflows displace human staff, causing massive seat-count contractions for seat-based pricing models.	Customer support operations transitioning from 8 human support agents down to 1 or 2 human supervisors managing AI agents, destroying seat-based revenue models (forcing vendors like Zendesk/Help Scout toward outcome-based pricing).
-9	Managed Asset Obsolescence	The underlying workflow, asset, or business practice managed by the software becomes redundant due to shifts in AI-driven operations.	Platforms designed to manage take-home coding tests facing obsolescence as hiring processes pivot to live pair-programming to evaluate candidate AI usage effectively.
-10	Agentic Software Replacement	Competitors combine core software functionality with autonomous AI agents (offering 90% accuracy) at a higher price point (300–500/mo), enabling clients to eliminate operational roles entirely.	Receptionist or call-centre management tools (50/mo) being replaced by fully agentic software (300–$500/mo) that eliminates the wage cost of the human staff member, driving non-agentified tools to zero.
+| # | Threat Vector | Mechanism & Operational Impact | Industry Example / Manifestation |
+|---|---|---|---|
+| 7 | Customer Industry Elimination | AI wipes out entire customer business categories, causing severe involuntary churn that product improvements cannot reverse. | 80% to 90% of traditional translation and transcription agencies face revenue collapse due to automated AI processing, severely impacting the SaaS vendors selling to them. |
+| 8 | Seat Contraction | Automated AI workflows displace human staff, causing massive seat-count contractions for seat-based pricing models. | Customer support operations transitioning from 8 human support agents down to 1 or 2 human supervisors managing AI agents, destroying seat-based revenue models (forcing vendors like Zendesk/Help Scout toward outcome-based pricing). |
+| 9 | Managed Asset Obsolescence | The underlying workflow, asset, or business practice managed by the software becomes redundant due to shifts in AI-driven operations. | Platforms designed to manage take-home coding tests facing obsolescence as hiring processes pivot to live pair-programming to evaluate candidate AI usage effectively. |
+| 10 | Agentic Software Replacement | Competitors combine core software functionality with autonomous AI agents (offering 90% accuracy) at a higher price point (300–500/mo), enabling clients to eliminate operational roles entirely. | Receptionist or call-centre management tools (50/mo) being replaced by fully agentic software (300–$500/mo) that eliminates the wage cost of the human staff member, driving non-agentified tools to zero. |
 
 3. Analysis of Classic SaaS Moats
 
 Historically, software founders relied on nine conventional moats to protect market share. AI development tools have neutralized or severely eroded six of these factors.
 
-                           STATUS OF CLASSIC SAAS MOATS
-                           
-  ┌─────────────────────────────────────┬─────────────────────────────────────┐
-  │         DYING / ERODED MOATS        │            DURABLE MOATS            │
-  ├─────────────────────────────────────┼─────────────────────────────────────┤
-  │ ✖ Unique Features                   │ ✔ System of Record                  │
-  │ ✖ Owned Traffic Channels / SEO      │ ✔ Multi-User Coordination           │
-  │ ✖ Clever Code / Complex Algorithms  │ ✔ Brand & Trusted Authority         │
-  │ ✖ UX Familiarity                    │                                     │
-  │ ✖ API Integrations                  │                                     │
-  │ ✖ High Switching Costs (Data/Export)│                                     │
-  └─────────────────────────────────────┴─────────────────────────────────────┘
+**Status of Classic SaaS Moats**
+
+| Dying / Eroded Moats | Durable Moats |
+|---|---|
+| ✖ Unique Features | ✔ System of Record |
+| ✖ Owned Traffic Channels / SEO | ✔ Multi-User Coordination |
+| ✖ Clever Code / Complex Algorithms | ✔ Brand & Trusted Authority |
+| ✖ UX Familiarity | |
+| ✖ API Integrations | |
+| ✖ High Switching Costs (Data/Export) | |
 
 
 Detailed Breakdown of Classic Moat Erosion
@@ -102,23 +104,18 @@ Detailed Breakdown of Classic Moat Erosion
 
 To remain defensible against AI disruption and secure premium M&A valuation multiples, a SaaS business must possess one or more of the following eight durable moats.
 
-                         THE 8 DURABLE SAAS MOATS (2026+)
-                         
-     1. Brand & Authority          2. System of Record          3. Permission to Act
-   ┌──────────────────────┐      ┌──────────────────────┐     ┌──────────────────────┐
-   │ Buyers trust & build │      │ Operational source   │     │ Directly executes    │
-   │ careers around you.  │      │ of truth & balances. │     │ financial/core ops.  │
-   └──────────────────────┘      └──────────────────────┘     └──────────────────────┘
-     4. Unverified Output          5. Regulatory Approvals      6. Multi-User Network
-   ┌──────────────────────┐      ┌──────────────────────┐     ┌──────────────────────┐
-   │ Output accepted      │      │ Holds official third-│     │ Entire communities   │
-   │ without checking.    │      │ party certifications.│     │ must move at once.   │
-   └──────────────────────┘      └──────────────────────┘     └──────────────────────┘
-     7. Collective Learning        8. High Maintenance Burden
-   ┌──────────────────────┐      ┌──────────────────────┐
-   │ Cross-customer data  │      │ Operational/DevOps   │
-   │ makes system smarter.│      │ headache to maintain.│
-   └──────────────────────┘      └──────────────────────┘
+**The 8 Durable SaaS Moats (2026+)**
+
+| # | Durable Moat | Core Idea |
+|---|---|---|
+| 1 | Brand & Authority | Buyers trust & build careers around you. |
+| 2 | System of Record | Operational source of truth & balances. |
+| 3 | Permission to Act | Directly executes financial/core ops. |
+| 4 | Unverified Output | Output accepted without checking. |
+| 5 | Regulatory Approvals | Holds official third-party certifications. |
+| 6 | Multi-User Network | Entire communities must move at once. |
+| 7 | Collective Learning | Cross-customer data makes system smarter. |
+| 8 | High Maintenance Burden | Operational/DevOps headache to maintain. |
 
 
 Moat 1: Brand & Trusted Authority
@@ -172,6 +169,7 @@ Moat 7: Collective Learning Loops
 
 * Core Definition: An architectural structure where operational data generated by every active customer continuously trains a central model, making the application systematically smarter and more accurate for all other customers.
 
+```text
                        COLLECTIVE LEARNING LOOP ARCHITECTURE
                        
                    ┌─────────────────────────────────────────┐
@@ -194,6 +192,7 @@ Moat 7: Collective Learning Loops
                    │  4. Instant System-Wide Improvement     │
                    │     for All Active Merchants            │
                    └─────────────────────────────────────────┘
+```
 
 
 * Three Mandatory Gates for Moat Validity:
@@ -219,60 +218,32 @@ Moat 8: High Maintenance / Operational Burden
 
 Founders must evaluate their software business against these eight fundamental diagnostic questions:
 
-┌───┬───────────────────────────┬───────────────────────────────────────────────────────────┐
-│ # │ Moat Dimension            │ Diagnostic Evaluation Question                            │
-├───┼───────────────────────────┼───────────────────────────────────────────────────────────┤
-│ 1 │ Brand & Authority         │ Who has built their career or business around             │
-│   │                           │ recommending or defending your software?                  │
-├───┼───────────────────────────┼───────────────────────────────────────────────────────────┤
-│ 2 │ System of Record          │ Do you hold the definitive operational source of truth    │
-│   │                           │ and balances, or just a secondary view of the data?       │
-├───┼───────────────────────────┼───────────────────────────────────────────────────────────┤
-│ 3 │ Permission to Act         │ Does your software directly execute operational/financial │
-│   │                           │ actions, or does it merely analyze and report?            │
-├───┼───────────────────────────┼───────────────────────────────────────────────────────────┤
-│ 4 │ Unverified Output         │ Do customers trust your output entirely without feeling   │
-│   │                           │ compelled to double-check your calculations?              │
-├───┼───────────────────────────┼───────────────────────────────────────────────────────────┤
-│ 5 │ Regulatory Approvals      │ What official third-party certifications or regulatory    │
-│   │                           │ approvals do you hold that a competitor must wait for?    │
-├───┼───────────────────────────┼───────────────────────────────────────────────────────────┤
-│ 6 │ Multi-User Coordination   │ Who has to agree to replace your software—a single        │
-│   │                           │ user or an entire organisation/network simultaneously?   │
-├───┼───────────────────────────┼───────────────────────────────────────────────────────────┤
-│ 7 │ Collective Learning Loops │ Does an event or action taken by one customer             │
-│   │                           │ systematically make the product smarter for everyone else?│
-├───┼───────────────────────────┼───────────────────────────────────────────────────────────┤
-│ 8 │ High Maintenance Burden   │ What ongoing infrastructure, DevOps, or administrative    │
-│   │                           │ burden do you maintain that newcomers will despise running?│
-└───┴───────────────────────────┴───────────────────────────────────────────────────────────┘
+| # | Moat Dimension | Diagnostic Evaluation Question |
+|---|---|---|
+| 1 | Brand & Authority | Who has built their career or business around recommending or defending your software? |
+| 2 | System of Record | Do you hold the definitive operational source of truth and balances, or just a secondary view of the data? |
+| 3 | Permission to Act | Does your software directly execute operational/financial actions, or does it merely analyze and report? |
+| 4 | Unverified Output | Do customers trust your output entirely without feeling compelled to double-check your calculations? |
+| 5 | Regulatory Approvals | What official third-party certifications or regulatory approvals do you hold that a competitor must wait for? |
+| 6 | Multi-User Coordination | Who has to agree to replace your software—a single user or an entire organisation/network simultaneously? |
+| 7 | Collective Learning Loops | Does an event or action taken by one customer systematically make the product smarter for everyone else? |
+| 8 | High Maintenance Burden | What ongoing infrastructure, DevOps, or administrative burden do you maintain that newcomers will despise running? |
 
 
 5.2 Strategic Transition Pathways
 
 If a SaaS product relies primarily on vulnerable, first-generation features, the business must engineer a strategic transition toward durable moat territory:
 
-                            STRATEGIC TRANSITION PATHWAYS
+**Strategic Transition Pathways**
 
-   CURRENT POSITION                                       TARGET DURABLE MOAT
-┌───────────────────────┐                              ┌───────────────────────┐
-│ Single-Point Tool     │ ───────────────►──────────── │ System of Record      │
-└───────────────────────┘                              └───────────────────────┘
-┌───────────────────────┐                              ┌───────────────────────┐
-│ Analytical / Reporting│ ───────────────►──────────── │ Permission to Act     │
-└───────────────────────┘                              └───────────────────────┘
-┌───────────────────────┐                              ┌───────────────────────┐
-│ Feature Calculation   │ ───────────────►──────────── │ Unverified Output     │
-└───────────────────────┘                              └───────────────────────┘
-┌───────────────────────┐                              ┌───────────────────────┐
-│ Single-Seat Utility   │ ───────────────►──────────── │ Multi-User Network    │
-└───────────────────────┘                              └───────────────────────┘
-┌───────────────────────┐                              ┌───────────────────────┐
-│ Siloed Data App       │ ───────────────►──────────── │ Collective Learning   │
-└───────────────────────┘                              └───────────────────────┘
-┌───────────────────────┐                              ┌───────────────────────┐
-│ Clean Application     │ ───────────────►──────────── │ Operational Burden    │
-└───────────────────────┘                              └───────────────────────┘
+| Current Position | Target Durable Moat |
+|---|---|
+| Single-Point Tool | System of Record |
+| Analytical / Reporting | Permission to Act |
+| Feature Calculation | Unverified Output |
+| Single-Seat Utility | Multi-User Network |
+| Siloed Data App | Collective Learning |
+| Clean Application | Operational Burden |
 
 
 1. From Vertical Tool to Ecosystem Brand: Shift from selling isolated software features to cultivating a certified partner, agency, or consultant ecosystem that mandates your tool to their clients.
