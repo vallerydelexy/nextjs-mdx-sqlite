@@ -1,4 +1,5 @@
 import rehypeHighlight from "rehype-highlight";
+import remarkGfm from "remark-gfm";
 import { visit } from "unist-util-visit";
 import typescript from "highlight.js/lib/languages/typescript";
 import javascript from "highlight.js/lib/languages/javascript";
@@ -28,7 +29,7 @@ const highlightOptions = {
 
 export const mdxOptions = {
   mdxOptions: {
-    remarkPlugins: [],
+    remarkPlugins: [remarkGfm],
     rehypePlugins: [
       [rehypeHighlight, highlightOptions],
       () => (tree) => {

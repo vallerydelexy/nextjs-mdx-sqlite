@@ -17,8 +17,11 @@ const TableOfContents = ({ content }) => {
 
   useEffect(() => {
     const extractHeadings = (mdxContent) => {
+      const withoutCode = mdxContent
+        .replace(/```[\s\S]*?```/g, '')
+        .replace(/`[^`]*`/g, '');
       const headingRegex = /^(#{1,6})\s+(.+)$/gm;
-      const matches = [...mdxContent.matchAll(headingRegex)];
+      const matches = [...withoutCode.matchAll(headingRegex)];
       
       return matches.map((match) => {
         const text = match[2];
@@ -53,15 +56,17 @@ const TableOfContents = ({ content }) => {
   
 
   return (
-    <Card className="p-4 sticky top-20 max-h-[calc(100vh-2rem)] overflow-y-auto">
-      <h3 className="font-semibold mb-4">Table of Contents</h3>
+    <Card className="sticky top-24 max-h-[calc(100vh-7rem)] overflow-y-auto rounded-2xl border-white/50 bg-white/80 p-5 text-stone-700 shadow-[0_20px_60px_-20px_rgba(0,0,0,0.25)] backdrop-blur-2xl backdrop-saturate-150 dark:border-white/10 dark:bg-[#0b1020]/80 dark:text-stone-200">
+      <h3 className="mb-4 font-semibold text-stone-900 dark:text-stone-50">
+        Table of Contents
+      </h3>
       <nav>
-        <ul className="space-y-2">
-          {headings.map((heading) => (
+        <ul className="space-y-2 text-sm leading-snug">
+          {headings.map((heading, index) => (
             <li
-              key={heading.id}
-              className="cursor-pointer hover:text-blue-500 transition-colors"
-              style={{ paddingLeft: `${(heading.level - 1) * 1}rem` }}
+              key={`${heading.id}-${index}`}
+              className="cursor-pointer transition-colors hover:text-amber-600 dark:hover:text-amber-400"
+              style={{ paddingLeft: `${Math.max(0, heading.level - 2) * 0.75}rem` }}
               onClick={() => scrollToHeading(heading.id)}
             >
               {heading.text}

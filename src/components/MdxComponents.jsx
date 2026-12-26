@@ -27,6 +27,18 @@ const HeadingWrapper = ({ level, children }) => {
 };
 
 export const mdxComponents = {
+  table: ({ children, ...props }) => (
+    <div className="my-6 w-full overflow-x-auto rounded-lg border border-stone-900/10 dark:border-white/10">
+      <table {...props}>{children}</table>
+    </div>
+  ),
+  img: (props) => (
+    <img
+      {...props}
+      loading="lazy"
+      className="mx-auto my-6 max-w-full rounded-xl border border-stone-900/10 shadow-md dark:border-white/10"
+    />
+  ),
   h1: (props) => <HeadingWrapper level={1} {...props} />,
   h2: (props) => <HeadingWrapper level={2} {...props} />,
   h3: (props) => <HeadingWrapper level={3} {...props} />,

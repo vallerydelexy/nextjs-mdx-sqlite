@@ -195,6 +195,12 @@ code {
   }
 }
 
+.article-prose pre code,
+.article-prose pre code.hljs {
+  background: transparent;
+  padding: 0;
+}
+
 /* Suppress iOS Safari QuickTime overlay & playback HUD */
 video::-webkit-media-controls,
 video::-webkit-media-controls-start-playback-button,
